@@ -36,51 +36,27 @@
   * [ ] Longer term:
     * [ ] Cross-ref with other data sources, to complement missing dates (esp. NA-NA in career start), see list below (all.rugby and so on)
     * [ ] Leverage an LLM to retrieve missing information from WP articles' body, and other textual sources
-* [x] Check that B&I Lions stints don't last longer than 1 year > actually not relevant
+* [x] Check that B&I Lions stints don't last longer than 1 year > actually not relevant, historically
 * [x] Check that pre-professionalism stints with ZA provinces are categorized as *regional* > not sure about that
-* [x] Complement missing start-end year for senior *national* stints (?)
-* [x] Check that years are present in all Barbarians stints
-* [x] Issue with missing start years for stints with youth national teams, when birth date is available
-* [x] Missing youth national team *end* dates: check existing script (maybe it focuses only on *start* dates)
 * [ ] Some overlapping stints remain (same team, strictly overlapping dates)
-* [x] Birthyear/univ stint of Japanese players can be infered from one another + names + positions
-* [x] Check unicity of positions
-* [ ] Check completely stintless players
 * [x] Insert hard ID in `players.csv` table, so that they don't get a new number each time the SQL version is regenerated
-  * [ ] Problem with player ordering: must check that
+  * [ ] Problem with current player ordering: must check that
   * [ ] Why not doing the same thing for `stints.csv`? (wait after having finished complementing stints)
+  * [ ] Use this internal player id in stints table, instead of WD
+  * [ ] Same for teams: use the internal id
 * [ ] Uniformize certain field names in SQL tables: `lastname`, `firstname`, `altname`, `location_name`, `nation_name` => `name`
 * [ ] Could easily add locations of French clubs (manually)
 * [ ] Leverage B&I Lions + Barbarians websites to complement these stints
 * [ ] Re-identify players searched manually
-* [ ] Check Wakefield Trinity / Salford Red Devils stints
-* [ ] Handle one-stint players
+* [ ] Check Wakefield Trinity / Salford Red Devils stints (league clubs after some date)
+* [ ] Check that all international players from tier-1 teams + barbarians and lions are present in the DB
 
 
 # STATS & PLOTS
 * Player stats
-  * [x] Distribution of players by nation
-  * [x] Distribution of weight/height depending on position
-  * [x] Evolution of the number of players based on birthdate (or activity?) and nation
-  * [x] Evolution of the number of stints based on start date and nation
-  * [x] Evolution of the height / weight over time
   * [ ] For larger position granularities, we could dis-aggregate: replace "Prop" by both types of prop, and so on
-  * [x] Use WP links to plot data sources (static and dynamic)
-  * [x] Cross-ref sources and nations: is there a match?
-* Team stats
-  * [x] Distribution of teams by nation
-  * [x] Use WP links to plot data sources (static and dynamic)
-  * [x] Cross-ref sources and nations: is there a match?
-* Stint stats
-  * [x] Distribution of stints by source and nation (both players and teams)
-  * [x] Distribution of stints by source
-    * [x] Find a way to show how redundant they are
-  * [x] Cross-ref sources and nations: is there a match?
-* [x] Completeness stats:
-  * [x] Static: for each field, proportion of empty rows
-  * [x] Evolution: proportion of missing values over time
-* [x] Add WW1 & WW2 to the evolution plots
-  * [x] Japanes worldcup date? (to explain increase in jaWP?)
+* DB update: plot old vs. new stats, especially data completeness (nbr of stints, active players/teams...)
+
 
 # DATA AUGMENTATION FOR NET EXTRACTION
 For net extraction, we need all the dates to be filled, and we can allow more approximation when estimating them.
@@ -97,6 +73,7 @@ For net extraction, we need all the dates to be filled, and we can allow more ap
 * [ ] missing end years:
     * [ ] last stint of the career: use an approximate age limit : 35 years? average career duration? 2026 for stints starting in 2024 and after?
     * [ ] other stints: leverage start year of the following stint, if present. otherwise: average stint duration for this team? or for the considered player?
+
 
 # ALTERNATIVE DATABASES
 These are the alternative databases, which could potentially be used to check the completeness of ours, and/or complement it:
