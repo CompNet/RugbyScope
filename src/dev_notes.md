@@ -50,6 +50,7 @@
 * [ ] Re-identify players searched manually
 * [ ] Check Wakefield Trinity / Salford Red Devils stints (league clubs after some date)
 * [ ] Check that all international players from tier-1 teams + barbarians and lions are present in the DB
+* [ ] Check players with a single (non-club?) stint
 
 
 # STATS & PLOTS
