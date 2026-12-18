@@ -4413,7 +4413,7 @@
 4469,NA,"RCM Palavas Lunel","Club/franchise team",NA,NA,"Rugby Club Méditerranée Palavas","French Rugby Federation","France","Fédérale 2 - Poule 3",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4470,NA,"Salanque Côte Radieuse","Club/franchise team",NA,NA,"Canet-Sainte-Marie; La Salanque Côte-Radieuse; Salanque CR; Salanque CR XV; SCR XV; サランクCR","French Rugby Federation","France","Fédérale 2 - Poule 3",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4471,NA,"US Canton d'Alban","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Fédérale 2 - Poule 3",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-4472,NA,"4 Cantons BHAP","Club/franchise team",NA,NA,"Entente des 4 cantons; Entente des 4 Cantons; Entente Des 4 Cantons","French Rugby Federation","France","Fédérale 2 - Poule 4",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+4472,NA,"4 Cantons BHAP","Club/franchise team",2020-05-09,NA,"4 Cantons Bastides Haut Agenais Périgord; 4 C XV; Entente des 4 cantons; Entente des 4 Cantons; Entente Des 4 Cantons","French Rugby Federation","France","Fédérale 2 - Poule 4",6,NA,NA,"Monflanquin; Villeréal; Castillonnès; Cancon",NA,NA,NA,NA,NA,NA,NA,NA,"Merger of the first teams of US Castillonnès, US Monflanquin Cancon, and US Villeréal"
 4473,NA,"JA Isle","Club/franchise team",NA,NA,"Ja Isle","French Rugby Federation","France","Fédérale 2 - Poule 4",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4474,NA,"RC Arpajon Veinazès","Club/franchise team",NA,NA,"RC Arpajon; RC Arpajon-Veinazès","French Rugby Federation","France","Fédérale 2 - Poule 4",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4475,NA,"RC Clermont Cournon-d'Auvergne","Club/franchise team",NA,NA,"RC Clermont-Cournon; RC Clermont Cournon; RC Clermont Cournon D'Auvergne","French Rugby Federation","France","Fédérale 2 - Poule 4",6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -4729,7 +4729,7 @@
 4793,NA,"Rugby Club Muretain","Club/franchise team",NA,NA,"Avenir muretain XV; RC muretain; RC Muretain","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4794,NA,"Rugby Club Plages d'Orb","Club/franchise team",NA,NA,"RC les plages d'Orb; Valras-Plage & Sérignan","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4795,NA,"Rugby Club Saint Sulpice La Pointe XV","Club/franchise team",NA,NA,"RC Saint Sulpice La Pointe","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-4796,NA,"Saint Juery Arthes Olympique Rugby","Club/franchise team",NA,NA,"U.S. Saint-Juérienne","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+4796,NA,"Saint Juery Arthes Olympique Rugby","Club/franchise team",NA,NA,"U.S. Saint-Juérienne; Saint-Juéry Arthès Olympique Rugby","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4797,NA,"Stade O Maubourguetois Rugby","Club/franchise team",NA,NA,"SO Maubourguet; SO maubourguetois","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4798,NA,"Stade Saint Gaudinois Luchonnais Boulonnais XV","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4799,NA,"Toulouse Electrogaz Club","Club/franchise team",NA,NA,"Electrogaz Tolosa","French Rugby Federation","France","Régionale 1 - Ligue Occitanie",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -7269,7 +7269,7 @@
 7382,NA,"US Die","Club/franchise team",NA,NA,NA,"French Rugby Federation","France",NA,NA,NA,NA,"Die",NA,NA,NA,NA,NA,NA,NA,NA,NA
 7383,NA,"Us Izonnaise","Club/franchise team",1972-01-01,2018-06-06,"Izon; US Izon","French Rugby Federation","France",NA,NA,NA,NA,"Izon",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with Entente Ambarès-Saint-Loubès to form Union Rugby Clubs XV"
 7384,NA,"US Juillacoise","Club/franchise team",1921-01-01,2019-01-01,"Union Sportive Juillacoise Rugby; US Juillac","French Rugby Federation","France",NA,NA,NA,NA,"Juillac",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Objat to form US Juillac-Objat"
-7385,NA,"US Monflanquin","Club/franchise team",1920-01-01,2018-01-01,NA,"French Rugby Federation","France",NA,NA,NA,NA,"Monflanquin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+7385,NA,"US Monflanquin","Club/franchise team",1920-01-01,2018-06-01,NA,"French Rugby Federation","France",NA,NA,NA,NA,"Monflanquin",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with RC Cancons to form US Monflanquin Cancons"
 7386,NA,"US Montayral","Club/franchise team",NA,NA,NA,"French Rugby Federation","France",NA,NA,NA,NA,"Montayral",NA,NA,NA,NA,NA,NA,NA,NA,NA
 7387,NA,"US Montpelliéraine","Club/franchise team",1924-01-01,1940-01-01,"US Montpellier","French Rugby Federation","France",NA,NA,NA,NA,"Montpellier",NA,NA,NA,NA,NA,NA,NA,NA,NA
 7388,NA,"US Objat","Club/franchise team",NA,2019-01-01,"Union Sportive Objat; Union Sportive Objat Rugby","French Rugby Federation","France",NA,NA,NA,NA,"Objat",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Juillacoise to form US Juillac-Objat"
@@ -8033,3 +8033,8 @@
 8164,NA,"North Canterbury Rugby Football Union","Regional team",NA,NA,"North Canterbury; North Canterbury Football Club","New Zealand Rugby","New Zealand",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 8165,NA,"Stithians RFC","Club/franchise team",1890-01-01,NA,"Stithians Rugby Football Club","Rugby Football Union","England",NA,NA,NA,NA,"Stithians; Cornwall",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8166,NA,"Eldoret RFC","Club/franchise team",1930-01-01,NA,"Eldoret Rugby Football Club; Eldoret RC; Eldoret Rugby Club","Kenya Rugby Football Union","Kenya",NA,NA,NA,NA,"Eldoret",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8167,NA,"RC Marine Nationale","Military/police team",NA,NA,"Rugby Club de la Marine Nationale","None","France",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8168,NA,"US Castillonnès","Club/franchise team",1908-10-15,NA,"Union Sportive Castillonnésienne; Union Sportive Castillonnès; Castillonnès; Castillonnes","French Rugby Federation","France",NA,NA,"Stade Henri Moret",NA,"Castillonnès",NA,NA,NA,NA,NA,NA,NA,NA,"A part of the club merged with US Monflanquin Cancon and US Villeréal to form 4 Cantons BHAP, while a part remained independent"
+8169,NA,"RC Cancons","Club/franchise team",NA,2018-06-01,"Racing Club Canconnais; Racing Club Cancon","French Rugby Federation","France",NA,NA,"Stade Michel Royer",NA,"Cancon",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Monflanquin to form US Monflanquin Cancon"
+8170,NA,"US Monflanquin Cancon","Club/franchise team",2018-06-01,2020-05-09,"Union Sportive Monflanquin Cancon","French Rugby Federation","France",NA,NA,NA,NA,"Monflanquin, Cancon",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Castillonnès and US Villeréal to form 4 Cantons BHAP"
+8171,NA,"US Villeréal","Club/franchise team",1906-01-01,2020-05-09,"USV; Union Sportive Villeréalaise; Union Sportive Villeréal; US Villeréalaise ","French Rugby Federation","France",NA,NA,"Stade Léo Cheyrou",NA,"Villeréal",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Castillonnès and US Monflanquin Cancon to form 4 Cantons BHAP"
