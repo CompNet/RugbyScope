@@ -173,13 +173,13 @@ print(ids)
 # by <- as.integer(format(players[idx, "birthDate"], "%Y"))
 # print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
 
-# players with several stints missing both years
-idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]))
-tt <- table(stints[idx, "playerId"])
-ids <- names(tt[which(tt > 1)])
-idx <- which(players[, "wikidataId"] %in% ids)
-by <- as.integer(format(players[idx, "birthDate"], "%Y"))
-print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
+# # players with several stints missing both years
+# idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]))
+# tt <- table(stints[idx, "playerId"])
+# ids <- names(tt[which(tt > 1)])
+# idx <- which(players[, "wikidataId"] %in% ids)
+# by <- as.integer(format(players[idx, "birthDate"], "%Y"))
+# print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
 
 # # japanese players without a birthdate but at least one dated stint
 # jap_plyrs <- players[grepl("Japan", players[, "citizenships"], fixed = TRUE) | grepl("Japan", players[, "sportNations"], fixed = TRUE), "wikidataId"]
