@@ -51,6 +51,7 @@
 * [ ] Check Wakefield Trinity / Salford Red Devils stints (league clubs after some date)
 * [ ] Check that all international players from tier-1 teams + barbarians and lions are present in the DB
 * [ ] Check players with a single (non-club?) stint
+* [ ] **Check players with not stint at all**
 
 
 # STATS & PLOTS
@@ -114,3 +115,7 @@ These are the alternative databases, which could potentially be used to check th
   https://rugby.statbunker.com/players/getPlayerHistory?player_id=8586
 * **Ultimate Rugby:** https://www.ultimaterugby.com
   * Not great, seems like a copy of WP data, eg. https://www.ultimaterugby.com/antoine-dupont
+* **RugbyPy** / **Rugbydata**
+  * https://github.com/seanyboi/rugbypy
+  * https://github.com/seanyboi/rugbydata
+  * This repo seems to be open source, could be integrated into RugbyScope (or interconnected with it)
