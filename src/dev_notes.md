@@ -52,6 +52,9 @@
 * [ ] Check that all international players from tier-1 teams + barbarians and lions are present in the DB
 * [ ] Check players with a single (non-club?) stint
 * [ ] **Check players with not stint at all**
+* [ ] Verifications:
+  * [ ] In stints, check that the team WD and RS ids are in the correct order
+  * [ ] Check that each team name matches its id (in stints)
 
 
 # STATS & PLOTS
