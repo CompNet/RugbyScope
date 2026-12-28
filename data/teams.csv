@@ -3758,7 +3758,7 @@
 3813,NA,"Warrigals Rugby","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Mt Isa",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 3814,NA,"Caboolture Rugby Union","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 3815,NA,"Caloundra Rugby Union","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-3816,NA,"Fraser Coast Rugby Union","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+3816,NA,"Fraser Coast Rugby Union","Club/franchise team",2001-01-01,NA,"Fraser Coast Mariners; Fraser Coast Rugby Union FC; Fraser Coast Rugby Union Football Club","Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Merger of Maryborough Mud Crabs and Hervey Bay Fighting Whiting"
 3817,NA,"Gympie Rugby Union","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 3818,NA,"Maroochydore Rugby Union","Club/franchise team",NA,NA,"Maroochydore Swans","Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 3819,NA,"Noosa District Rugby Union","Club/franchise team",NA,NA,NA,"Rugby Australia","Australia","Queensland Country Rugby Union - Sunshine Coast",5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -5672,7 +5672,7 @@
 5743,NA,"Te Puke Sports & Recreation Club","Club/franchise team",NA,NA,"Te Puke; Te Puke Sports","New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5744,NA,"Te Puna Rugby Football Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5745,NA,"Te Teko Rugby Football Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-5746,NA,"Te Whanau A Apanui Sports Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+5746,NA,"Te Whanau A Apanui Sports Club","Club/franchise team",NA,NA,"Te Whānau Sports Club","New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5747,NA,"Waikite Sports Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5748,NA,"Waimana Rugby Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5749,NA,"Waiohau Rugby Sports & Cultural Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Bay of Plenty Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -8074,3 +8074,8 @@
 8205,NA,"S. Thomas' College","Club/franchise team",1955-01-01,NA,"S. Thomas' College Mount Lavinia; STC","Sri Lanka Rugby","Sri Lanka",NA,NA,NA,NA,"Mount Lavinia",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8206,NA,"Royal College","Club/franchise team",1916-01-01,NA,"Royal College Colombo","Sri Lanka Rugby","Sri Lanka",NA,NA,NA,NA,"Colombo",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8207,NA,"Old Thomians RFU","Club/franchise team",1997-03-25,NA,"OTRFU; Old Thomians Rugby Football Union","Sri Lanka Rugby","Sri Lanka",NA,NA,NA,NA,"Mount Lavinia",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8208,NA,"Bay of Plenty Wasps","Club/franchise team",1962-01-01,NA,"Wasps Rugby Club; Wasps RC","New Zealand Rugby","New Zealand",NA,NA,NA,NA,"Rotorua",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8209,NA,"Indian Army Rugby","Military/police team",NA,NA,"Army Ref","Indian Rugby Football Union","India",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8210,NA,"UCLA Bruins","Club/franchise team",NA,NA,"University of California Los Angeles","USA Rugby","U.S.A.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8211,NA,"Devon and Cornwall Police RFC","Military/police team",NA,NA,"Devon and Cornwall Police Rugby Football Club","Rugby Football Union","England",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8212,NA,"Marrickville","Club/franchise team",1891-01-01,NA,NA,"Rugby Australia","Australia",NA,NA,NA,NA,"Marrickville",NA,NA,NA,NA,NA,NA,NA,NA,NA
