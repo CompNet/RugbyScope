@@ -147,7 +147,9 @@ tlog(2, "Number of modifications: ", change_nbr)  # 7,074 / 96,751 modifications
 idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]))
 length(unique(stints[idx, "playerId"]))
 ids <- unique(stints[idx, "playerId"])
-print(ids)
+idx <- which(players[, "wikidataId"] %in% ids)
+by <- as.integer(format(players[idx, "birthDate"], "%Y"))
+print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
 
 # # missing stint dates for barbarians
 # idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]) & stints[, "teamWdId"] == "Q807749")
