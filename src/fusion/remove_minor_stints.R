@@ -143,13 +143,19 @@ tlog(2, "Number of stints removed or modified: ", length(rem_flag)) # 3,753 / 96
 # total number of modifications
 tlog(2, "Number of modifications: ", change_nbr)  # 7,074 / 96,751 modifications (7%)
 
-# missing stint dates (both) in general
-idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]))
-length(unique(stints[idx, "playerId"]))
-ids <- unique(stints[idx, "playerId"])
-idx <- which(players[, "wikidataId"] %in% ids)
-by <- as.integer(format(players[idx, "birthDate"], "%Y"))
-print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
+
+
+
+########################################################################
+# various tests for manual correction
+
+# # missing stint dates (both) in general
+# idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]))
+# length(unique(stints[idx, "playerId"]))
+# ids <- unique(stints[idx, "playerId"])
+# idx <- which(players[, "wikidataId"] %in% ids)
+# by <- as.integer(format(players[idx, "birthDate"], "%Y"))
+# print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
 
 # # missing stint dates for barbarians
 # idx <- which(is.na(stints[, "startYear"]) & is.na(stints[, "endYear"]) & stints[, "teamWdId"] == "Q807749")
@@ -200,12 +206,16 @@ print(data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by))
 # idx <- which((grepl("Japan", players[, "citizenships"], fixed = TRUE) | grepl("Japan", players[, "sportNations"], fixed = TRUE)) & 
 #              !stri_detect_regex(players[, "altNames"], "[^\\p{Latin}\\p{Common}\\p{Inherited}]"))
 # print(players[idx, ])
+# # korean players without a japanese name
+# idx <- which((grepl("Korea", players[, "citizenships"], fixed = TRUE) | grepl("Korea", players[, "sportNations"], fixed = TRUE)) & 
+#              !stri_detect_regex(players[, "altNames"], "[^\\p{Latin}\\p{Common}\\p{Inherited}]"))
+# print(players[idx, ])
 
-# missing birthdates
-idx <- which(is.na(players[, "birthDate"]))
-tab <- data.frame(players[idx, "wikidataId"], players[idx, "fullName"])
-print(tab)
-write.csv(tab, file = file.path(data_folder, "missing_birthdate.csv"), row.names = FALSE)
+# # missing birthdates
+# idx <- which(is.na(players[, "birthDate"]))
+# tab <- data.frame(players[idx, "wikidataId"], players[idx, "fullName"])
+# print(tab)
+# write.csv(tab, file = file.path(data_folder, "missing_birthdate.csv"), row.names = FALSE)
 
 # # missing deathdates
 # idx <- which(is.na(players[, "deathDate"]))
@@ -222,6 +232,24 @@ by <- as.integer(format(players[idx, "birthDate"], "%Y"))
 tab <- data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by)
 print(tab)
 write.csv(tab, file = file.path(data_folder, "missing_position.csv"), row.names = FALSE)
+
+# no stint at all but at least a wikipedia page
+ids <- unique(stints[, "playerId"])
+has_wp <- !is.na(players[, "wikipediaEn"]) | !is.na(players[, "wikipediaEs"]) | !is.na(players[, "wikipediaFr"]) | !is.na(players[, "wikipediaIt"]) | !is.na(players[, "wikipediaJa"])
+idx <- which(!(players[, "wikidataId"] %in% ids) & has_wp)
+by <- as.integer(format(players[idx, "birthDate"], "%Y"))
+wp_en <- sapply(players[idx, "wikipediaEn"], function(x) if (is.na(x)) NA else paste0("https://en.wikipedia.org/wiki/", x))
+wp_es <- sapply(players[idx, "wikipediaEs"], function(x) if (is.na(x)) NA else paste0("https://es.wikipedia.org/wiki/", x))
+wp_fr <- sapply(players[idx, "wikipediaFr"], function(x) if (is.na(x)) NA else paste0("https://fr.wikipedia.org/wiki/", x))
+wp_it <- sapply(players[idx, "wikipediaIt"], function(x) if (is.na(x)) NA else paste0("https://it.wikipedia.org/wiki/", x))
+wp_ja <- sapply(players[idx, "wikipediaJa"], function(x) if (is.na(x)) NA else paste0("https://ja.wikipedia.org/wiki/", x))
+tab <- data.frame(players[idx, "wikidataId"], players[idx, "fullName"], by, wp_en, wp_es, wp_fr, wp_it, wp_ja)
+print(tab)
+write.csv(tab, file = file.path(data_folder, "missing_stint.csv"), row.names = FALSE)
+tt <- sapply(1:length(idx), function(i) paste0("What about ", players[idx[i], "fullName"], "'s career (born ", by[i], ")?"))
+write.csv(tt, file = file.path(data_folder, "missing_stint.txt"), row.names = FALSE)
+tab <- data.frame(players[idx, "wikidataId"], players[idx, "fullName"], "Amateur", "xxxx", NA, "xxxx", NA, NA, NA, NA, "WD")
+write.csv(tab[rep(seq_len(nrow(tab)), each = 10), , drop = FALSE], file = file.path(data_folder, "missing_stint_fill.csv"), row.names = FALSE)
 
 
 

@@ -43,14 +43,14 @@
   * [ ] Problem with current player ordering: must check that
   * [ ] Why not doing the same thing for `stints.csv`? (wait after having finished complementing stints)
   * [ ] Use this internal player id in stints table, instead of WD
-  * [ ] Same for teams: use the internal id
+  * [ ] Same for teams: use the internal id only, no WD id anymore
 * [ ] Uniformize certain field names in SQL tables: `lastname`, `firstname`, `altname`, `location_name`, `nation_name` => `name`
 * [ ] Could easily add locations of French clubs (manually)
 * [ ] Leverage B&I Lions + Barbarians websites to complement these stints
 * [ ] Re-identify players searched manually
 * [ ] Check that all international players from tier-1 teams + barbarians and lions are present in the DB
 * [ ] Check players with a single (non-club?) stint
-* [ ] **Check players with not stint at all**
+* [ ] **Check players with no stint at all**
 * [ ] Verifications:
   * [ ] In stints, check that the team WD and RS ids are in the correct order
   * [ ] Check that each team name matches its id (in stints)

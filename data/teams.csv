@@ -4855,7 +4855,7 @@
 4920,NA,"Cercle Jules Ferry Rugby Fleury Les Aubrais","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4921,NA,"Loches RO C","Club/franchise team",NA,NA,"Loches Roc Rugby; Loches ROC Rugby","French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4922,NA,"Oval Club Sancoinnais","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-4923,NA,"Rugby Esvres Club Val de L'indre","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+4923,NA,"Rugby Esvres Club Val de L'indre","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,"Esvres-sur-Indre",NA,NA,NA,NA,NA,NA,NA,NA,NA
 4924,NA,"US St Pierre Des Corps","Club/franchise team",NA,NA,"US St Pierre des Corps","French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4925,NA,"USM Montargis","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Centre-Val de Loire",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 4926,NA,"Ardennes Rugby","Club/franchise team",NA,NA,NA,"French Rugby Federation","France","Régionale 2 - Ligue Grand Est",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -5776,7 +5776,7 @@
 5847,NA,"Tongariro Sports Club Inc","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","King Country Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5848,NA,"Waitete Rugby Football Club","Club/franchise team",NA,NA,"Waitete; Waitete RFC","New Zealand Rugby","New Zealand","King Country Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5849,NA,"Waitomo Rugby Sports & Recreation Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","King Country Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-5850,NA,"Dannevirke RC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Manawatu Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+5850,NA,"Dannevirke RC","Club/franchise team",NA,NA,"Southern Hawke's Bay","New Zealand Rugby","New Zealand","Manawatu Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5851,NA,"Varsity RC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Manawatu Rugby Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5852,NA,"Allenton RC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Mid Canterbury Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 5853,NA,"Celtic RC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Mid Canterbury Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -6012,7 +6012,7 @@
 6091,NA,"Wainuiomata RFC","Club/franchise team",NA,NA,"Wainuiomata","New Zealand Rugby","New Zealand","Whanganui Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 6092,NA,"Wanganui Pirates","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Whanganui Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 6093,NA,"Wanganui Tech RC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Whanganui Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-6094,NA,"Wellington FC","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand","Whanganui Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+6094,NA,"Wellington FC","Club/franchise team",NA,NA,"Wellington Football Club","New Zealand Rugby","New Zealand","Whanganui Rugby Football Union League",4,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 6095,NA,"Mount Roskill Rugby Football Club","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 6096,NA,"Police Scotland Glasgow RFC","Military/police team",NA,NA,"Police Scotland","None","Scotland","West Regional League Division Three",8,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 6097,NA,"3Scots RFC","Club/franchise team",NA,NA,NA,"Scottish Rugby Union","Scotland","Caledonia Regional League North Division Four",9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -8019,7 +8019,7 @@
 8151,NA,"VRC Rugby","Club/franchise team",1908-01-01,NA,"Vancouver Rowing Club Rugby; Vancouver Rowing Club; Rowers RFC; ","Rugby Canada","Canada",NA,NA,"Brockton Oval",NA,"Vancouver",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8152,NA,"Neath Excelsiors","Club/franchise team",NA,NA,"Neath Excelsior","Welsh Rugby Union","Wales",NA,NA,NA,NA,"Neath",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8153,NA,"New Plymouth Old Boys RC","Club/franchise team",1919-01-01,NA,"NPOB; New Plymouth Old Boys; New Plymouth Old Boys Rugby Club","New Zealand Rugby","New Zealand",NA,NA,"Vogeltown Park",NA,"New Plymouth",NA,NA,NA,NA,NA,NA,NA,NA,NA
-8154,NA,"Entente Ambarès-Saint-Loubès","Club/franchise team",2001-01-01,2018-06-01,"Ambarès-Saint-Loubès","French Rugby Federation","France",NA,NA,NA,NA,"",NA,NA,NA,NA,NA,NA,NA,NA,"Merger of AS Ambarès and US Saint-Loubès"
+8154,NA,"Entente Ambarès-Saint-Loubès","Club/franchise team",2001-01-01,2018-06-01,"Ambarès-Saint-Loubès","French Rugby Federation","France",NA,NA,NA,NA,"Ambarès",NA,NA,NA,NA,NA,NA,NA,NA,"Merger of AS Ambarès and US Saint-Loubès"
 8155,NA,"AS Ambarès","Club/franchise team",1970-01-01,2001-01-01,"Association Sportive Ambarésienne","French Rugby Federation","France",NA,NA,NA,NA,"Ambarès",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with US Saint-Loubès to form Entente Ambarès-Saint-Loubès"
 8156,NA,"US Saint-Loubès","Club/franchise team",1978-01-01,2001-01-01,"Union Sportive Saint-Loubès","French Rugby Federation","France",NA,NA,NA,NA,"Saint-Loubès",NA,NA,NA,NA,NA,NA,NA,NA,"Merged with AS Ambarès to form Entente Ambarès-Saint-Loubès"
 8157,NA,"Aberystwyth University RFC","Club/franchise team",NA,NA,"Aberystwyth University","Welsh Rugby Union","Wales",NA,NA,NA,NA,"Aberystwyth",NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -8052,7 +8052,7 @@
 8184,NA,"Kawaminami RC","Club/franchise team",1971-01-01,NA,"Kawaminami Rugby Club; Kawaminami Club; 川南ラグビークラブ / 川南クラブ","Japan Rugby Football Union","Japan",NA,NA,NA,NA,"Kawaminami",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8185,NA,"Mitsui Dyestuffs","Club/franchise team",NA,NA,"Mitsui Chemical; 三井化学工業; Mitsui Kagaku Kogyo","Japan Rugby Football Union","Japan",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 8186,NA,"University of Massachusetts RFC","Club/franchise team",NA,NA,"University of Massachusetts Rugby Football Club; UMass Rugby Football Club; UMass RFC; University of Massachusetts","USA Rugby","U.S.A.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
-8187,NA,"University of Colorado Boulder Rugby","Club/franchise team",NA,NA,"UC Boulder; UC Boulder Rugby; University of Colorado Boulder","USA Rugby","U.S.A.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8187,NA,"University of Colorado Boulder Rugby","Club/franchise team",NA,NA,"UC Boulder; UC Boulder Rugby; University of Colorado Boulder; Colorado Buffaloes","USA Rugby","U.S.A.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 8188,NA,"Renegades XV","Invitational team",NA,NA,"Renegades","South African Rugby Union","South Africa",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 8189,NA,"Wollongong Vikings RC","Club/franchise team",1958-01-01,NA,"Wollongong Vikings Rugby Club; Wollongong Vikings","Rugby Australia","Australia",NA,NA,NA,NA,"Wollongong",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8190,NA,"Limerick FC","Club/franchise team",NA,NA,"Limerick Football Club","Irish Rugby Football Union","Ireland",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
@@ -8079,3 +8079,9 @@
 8211,NA,"Devon and Cornwall Police RFC","Military/police team",NA,NA,"Devon and Cornwall Police Rugby Football Club","Rugby Football Union","England",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
 8212,NA,"Marrickville","Club/franchise team",1891-01-01,NA,NA,"Rugby Australia","Australia",NA,NA,NA,NA,"Marrickville",NA,NA,NA,NA,NA,NA,NA,NA,NA
 8213,NA,"Heckmondwike FC","Club/franchise team",1871-01-01,NA,"Heckmondwike RFC; Heckmondwike","Rugby Football Union","England",NA,NA,"Beck Lane",NA,"Heckmondwike",NA,NA,NA,NA,NA,NA,NA,NA,"Initially a rugby union club, switched to rugby league in 1896, then to association football in 1903"
+8214,NA,"CO Bouchardais","Club/franchise team",1972-01-01,NA,"Club Omnisport Bouchardais","French Rugby Federation","France",NA,NA,NA,NA,"L'Île-Bouchard",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8215,NA,"Bray RFC","Club/franchise team",NA,NA,NA,"Irish Rugby Football Union","Ireland",NA,NA,NA,NA,"Bray",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8216,NA,"Auckland City","Club/franchise team",1891-01-01,NA,"City","New Zealand Rugby","New Zealand",NA,NA,NA,NA,"Auckland",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8217,NA,"Bridgwater Dreadnaughts","Club/franchise team",NA,NA,"Bridgwater Dreadnoughts","Rugby Football Union","England",NA,NA,NA,NA,"Bridgwater",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8218,NA,"Taieri Rovers","Club/franchise team",NA,NA,NA,"New Zealand Rugby","New Zealand",NA,NA,NA,NA,"Taieri",NA,NA,NA,NA,NA,NA,NA,NA,NA
+8219,NA,"Rangitīkei RFU Team","Club/franchise team",NA,NA,"Rangitīkei; Rangitīkei Rugby Football Union; Rangitikei","New Zealand Rugby","New Zealand",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
